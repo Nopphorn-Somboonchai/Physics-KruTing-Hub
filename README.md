@@ -1,205 +1,229 @@
-# ⚛️ Physics KruTing Hub
+# ⚛️ Physics KruTing Hub (PHYSICS M.6)
 
 <p align="center">
-  <b>แพลตฟอร์มการเรียนรู้ฟิสิกส์ระดับชั้นมัธยมศึกษาปีที่ 6 (เล่ม 5) เชิงโต้ตอบ (Interactive Learning Web Apps)</b>
+  <b>ศูนย์รวมและระบบบริหารจัดการลิงก์สื่อการเรียนรู้ฟิสิกส์ มัธยมศึกษาปีที่ 6 (เล่ม 5 และ เล่ม 6 : บทที่ 15-20) เชิงโต้ตอบ</b>
   <br>
-  พัฒนาขึ้นตามหลักสูตร สสวท. เพื่อส่งเสริมการเรียนรู้ของนักเรียนยุคดิจิทัล
+  พัฒนาขึ้นตามหลักสูตร สสวท. ในสไตล์ <b>Cyberpunk & Luxury Aesthetics</b> พร้อมระบบ Real-time Database และ PWA
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nopphorn-Somboonchai/physics-kruting-hub"><img src="https://img.shields.io/github/stars/nopphorn31/physics-kruting-hub?style=social" alt="Stars"></a>
-  <img src="https://img.shields.io/badge/Status-In%20Development-yellow" alt="Status">
+  <a href="https://github.com/Nopphorn-Somboonchai/physics-kruting-hub"><img src="https://img.shields.io/github/stars/Nopphorn-Somboonchai/physics-kruting-hub?style=social" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/Status-Online%20%26%20Realtime-brightgreen" alt="Status">
+  <img src="https://img.shields.io/badge/Modules-Ch%2015--20%20(Book%205%20%26%206)-purple" alt="Modules">
   <img src="https://img.shields.io/badge/Platform-PWA%20Ready-blue" alt="Platform">
+  <img src="https://img.shields.io/badge/Database-Firebase%20Firestore-FFCA28" alt="Firebase">
+  <img src="https://img.shields.io/badge/UI%20Style-Cyberpunk%20%26%20Luxury-ff00ff" alt="UI Style">
 </p>
 
 ---
 
 ## 🧭 สารบัญ (Table of Contents / Navigation)
 
-ใช้ลิงก์ด้านล่างเพื่อไปยังส่วนต่าง ๆ ของเอกสารได้อย่างรวดเร็ว:
-
-*   [🚀 Features / คุณสมบัติเด่น](#features)
-*   [🛠️ Technology Stack / เทคโนโลยีที่ใช้](#tech-stack)
-*   [📚 Learning Modules / บทเรียนที่เปิดสอน](#learning-modules)
-*   [📋 Standard Learning Template / รูปแบบบทเรียน](#standard-template)
-*   [📁 Project Structure / โครงสร้างโฟลเดอร์](#project-structure)
-*   [⚙️ Installation / วิธีติดตั้งและรันโปรแกรม](#installation)
-*   [🗺️ Project Roadmap / แผนการดำเนินงาน](#roadmap)
-*   [🎯 Final Goal / เป้าหมายหลักของโครงการ](#final-goal)
-*   [✍️ Author & Info / ผู้พัฒนา](#author)
-
----
-
-## <a id="features"></a>🚀 Features (คุณสมบัติเด่น)
-
-### 🎮 Interactive Learning Experience
-*   **บทเรียนแบบ Interactive:** เรียนรู้เนื้อหาผ่านตัวอักษรและสื่อโต้ตอบที่เป็นมิตรต่อผู้เรียน
-*   **Infographic สรุปเนื้อหา:** สรุปประเด็นหลักในรูปแบบอินโฟกราฟิกสวยงามและเข้าใจง่าย
-*   **Interactive Simulation:** แบบจำลองจำลองสถานการณ์ทางฟิสิกส์ให้ผู้เรียนได้ทดลองปรับเปลี่ยนค่าและสังเกตผล
-*   **โจทย์และแบบฝึกหัด:** มีโจทย์ตัวอย่างพร้อมแสดงวิธีทำแบบทีละขั้นตอน พร้อมแบบฝึกหัดสำหรับฝึกฝน
-*   **Quiz 10 ข้อ:** แบบทดสอบประเมินความเข้าใจท้ายบทเรียนแต่ละตอน
-*   **สรุปบทเรียน:** แหล่งรวบรวมสูตรและแนวคิดสำคัญแบบสรุปย่อ
-
-### 📈 Learning Progress & Analytics
-*   **ติดตามความก้าวหน้าการเรียน:** ระบบจะบันทึกสถานะการอ่านและการเรียนรู้ของแต่ละบทเรียน
-*   **บันทึกคะแนนแบบทดสอบ:** เก็บข้อมูลสถิติการทำควิซเพื่อวัดผลพัฒนาการ
-*   **ระบบความสำเร็จ (Achievement):** มอบเหรียญหรือตรารางวัลเมื่อบรรลุเป้าหมายการเรียนรู้
-*   **Learning Analytics:** ระบบวิเคราะห์การเรียนรู้ เพื่อช่วยสรุปจุดเด่นหรือจุดที่ต้องพัฒนาของผู้เรียน
-
-### ⚡ Modern Web Technology
-*   **Responsive Design & Mobile Friendly:** หน้าจอปรับแต่งอย่างลื่นไหลและเหมาะสมกับทุกขนาดอุปกรณ์
-*   **Progressive Web App (PWA):** รองรับการติดตั้งลงบนสมาร์ทโฟนหรือคอมพิวเตอร์เพื่อเปิดใช้งานได้รวดเร็วเสมือนแอปเนทีฟ
-*   **Fast Loading:** ความเร็วในการดาวน์โหลดหน้าเว็บสูง โหลดส่วนประกอบต่าง ๆ ได้รวดเร็ว
-*   **Offline Support:** รองรับการเข้าอ่านหน้าเว็บและทำกิจกรรมพื้นฐานแบบออฟไลน์ (ในส่วนที่รองรับข้อมูลแคช)
+*   [🚀 คุณสมบัติเด่นและระบบทำงานจริง (Features & Systems)](#features)
+*   [🛠️ เทคโนโลยีที่ใช้ในระบบจริง (Technology Stack)](#tech-stack)
+*   [📚 การจัดหมวดหมู่และบทเรียน (Categorized Modules: Ch 15-20)](#learning-modules)
+    *   [📘 ม.6 เล่ม 5 (บทที่ 15 - 17) — ✅ Status: Completed](#book-5)
+    *   [📙 ม.6 เล่ม 6 (บทที่ 18 - 20) — 🆕 Status: Added / In Development](#book-6)
+*   [🔒 ระบบผู้ดูแลระบบ (Admin Management System)](#admin-system)
+*   [📱 คุณสมบัติ PWA & Offline Support](#pwa-features)
+*   [📋 รูปแบบบทเรียนมาตรฐาน (Standard Learning Template)](#standard-template)
+*   [📁 โครงสร้างโปรเจกต์ (Project Structure)](#project-structure)
+*   [⚙️ การติดตั้งและเปิดใช้งาน (Installation & Setup)](#installation)
+*   [🗺️ แผนการพัฒนาโปรเจกต์ (Project Roadmap)](#roadmap)
+*   [🎯 เป้าหมายหลัก (Final Goal)](#final-goal)
+*   [✍️ ผู้พัฒนา (Author Info)](#author)
 
 ---
 
-## <a id="tech-stack"></a>🛠️ Technology Stack (เทคโนโลยีที่ใช้)
+## <a id="features"></a>🚀 คุณสมบัติเด่นและระบบทำงานจริง (Features & Systems)
 
-| Layer | Technology Badges | Description |
+### 🎨 Cyberpunk & Luxury UI/UX Design
+*   **Visual Aesthetics:** ออกแบบในสไตล์ **Cyberpunk & Luxury** ใช้โทนสีมืด (Dark Mode: `#050505`) ผสมผสาน Neon Glows (Neon Blue `#00f3ff`, Neon Pink `#ff00ff`, Luxury Gold `#ffd700`, Neon Red `#ff3333`)
+*   **Glassmorphism & Micro-animations:** การ์ดแผงกระจกโปร่งแสง (`glass-panel`) พร้อม Effect Hover, Scale, Glow และ Pulse
+*   **Modern Typography:** ใช้งานฟอนต์ Google Fonts 3 ตระกูล ได้แก่ `Orbitron` (สไตล์ Futuristic/Cyberpunk), `Rajdhani` (เน้นความคมชัดโมเดิร์น), และ `Sarabun` (เนื้อหาภาษาไทย)
+
+### ⚡ Real-time Data Synchronization
+*   **Firebase Firestore Snapshot:** ดึงและอัปเดตข้อมูลลิงก์สื่อการเรียนรู้แบบ Real-time ทันทีที่มีการเปลี่ยนแปลงในระบบด้วย `onSnapshot`
+*   **Automatic Order & Timestamp Sorting:** เรียงลำดับแสดงผลการ์ดตามฟิลด์ `order` และเวลาสร้าง `createdAt`
+*   **Dynamic Domain Icon Detection:** ตรวจสอบโดเมนของ URL อัตโนมัติ เพื่อแสดงไอคอนแบรนด์ (Google, YouTube, Facebook, Twitter/X, Instagram, GitHub, Netflix, Stack Overflow ฯลฯ)
+
+---
+
+## <a id="tech-stack"></a>🛠️ เทคโนโลยีที่ใช้ในระบบจริง (Technology Stack)
+
+| เลเยอร์ (Layer) | เทคโนโลยีที่ใช้ (Technologies) | รายละเอียดการใช้งานจริงใน `index.html` |
 | :--- | :--- | :--- |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | โครงสร้างหลักและสไตล์ที่ปรับแต่งเองแบบ Vanilla JS ไร้เฟรมเวิร์กเพื่อความเร็วในการโหลดขั้นสุด |
-| **Backend & Services** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) | ใช้ Firebase **Authentication** (ระบุตัวตนผู้ใช้), **Firestore** (บันทึกข้อมูลคะแนนและความก้าวหน้า), และ **Analytics** (วิเคราะห์สถิติผู้เรียน) |
-| **Deployment** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | ให้บริการโฮสติ้งและปรับแต่งการจัดส่งข้อมูล (Deployment) บน Vercel |
+| **Frontend UI** | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | โครงสร้าง HTML5, ES6 Modules (Vanilla JS), Tailwind CSS CDN, FontAwesome 6.4.0 |
+| **Design System** | ![Google Fonts](https://img.shields.io/badge/Google_Fonts-4285F4?style=flat-square&logo=google&logoColor=white) | ใช้ฟอนต์ Orbitron, Rajdhani, Sarabun ร่วมกับ Custom Cyberpunk Glassmorphism Styles |
+| **Backend & Database** | ![Firebase](https://img.shields.io/badge/Firebase_v10-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black) | **Firestore Database** สำหรับจัดเก็บข้อมูลลิงก์คอลเลกชัน `links` และ **Firebase Authentication** สำหรับ Admin Login |
+| **PWA & Offline** | ![Service Worker](https://img.shields.io/badge/Service_Worker-4285F4?style=flat-square&logo=pwa&logoColor=white) ![Manifest](https://img.shields.io/badge/Web_Manifest-000000?style=flat-square&logo=json&logoColor=white) | `manifest.json` สำหรับติดตั้งบนสมาร์ทโฟน/พีซี และ `sw.js` (Cache Version: `physics-hub-v1`) สำหรับ Offline Mode |
 
 ---
 
-## <a id="learning-modules"></a>📚 Learning Modules (บทเรียน)
+## <a id="learning-modules"></a>📚 การจัดหมวดหมู่และบทเรียน (Categorized Modules: Ch 15-20)
 
-*คลิกที่หัวข้อเพื่อยืดหรือยุบรายละเอียดของแต่ละบทเรียน (Interactive Toggle / Filtering):*
+ครอบคลุมเนื้อหาหลักสูตรฟิสิกส์ มัธยมศึกษาปีที่ 6 สสวท. ทั้งหมด 6 บทเรียน (เล่ม 5 และ เล่ม 6):
 
-<details open>
-<summary><b>🟢 Chapter 15 : แม่เหล็กและไฟฟ้า (Status: ✅ Completed)</b></summary>
-<br>
+```
+┌──────────────────────────────────────────────────────────────────────────┐
+│                    PHYSICS KRUTING HUB (PHYSICS M.6)                     │
+├──────────────────────────────────────────────────────────────────────────┤
+│ 📘 ม.6 เล่ม 5 (✅ Completed)                                              │
+│   ├── 🔹 บทที่ 15 แม่เหล็กและไฟฟ้า   [Category: School Work | Icon: EM.png]    │
+│   ├── 🔸 บทที่ 16 ความร้อนและแก๊ส     [Category: My Work     | Icon: thermal.png]│
+│   └── 🔻 บทที่ 17 ของแข็งและของไหล   [Category: Dev Zone    | Icon: solid.png]  │
+│                                                                          │
+│ 📙 ม.6 เล่ม 6 (🆕 Added / 🚧 In Development)                             │
+│   ├── ⚡ บทที่ 18 คลื่นแม่เหล็กไฟฟ้า  [Electromagnetic Waves]               │
+│   ├── ⚛️ บทที่ 19 ฟิสิกส์อะตอม        [Atomic Physics]                       │
+│   └── ☢️ บทที่ 20 ฟิสิกส์นิวเคลียร์ฯ   [Nuclear & Particle Physics]           │
+└──────────────────────────────────────────────────────────────────────────┘
+```
 
-| รหัสบทเรียน | หัวข้อย่อยและเนื้อหาที่ครอบคลุม |
-| :--- | :--- |
-| **WEB-15-01** | <ul><li>15.1 สนามแม่เหล็ก</li><li>15.2 แรงแม่เหล็ก</li><li>15.3 โมเมนต์ของแรงคู่ควบ</li></ul> |
-| **WEB-15-02** | <ul><li>15.4 กระแสไฟฟ้าเหนี่ยวนำและอีเอ็มเอฟเหนี่ยวนำ</li><li>15.5 ไฟฟ้ากระแสสลับ</li></ul> |
+### <a id="book-5"></a>📘 มัธยมศึกษาปีที่ 6 เล่ม 5 (Status: ✅ Completed / เสร็จสมบูรณ์แล้ว)
 
-</details>
-
-<details open>
-<summary><b>🟡 Chapter 16 : ความร้อนและแก๊ส (Status: 🚧 In Development)</b></summary>
-<br>
-
-| รหัสบทเรียน | หัวข้อย่อยและเนื้อหาที่ครอบคลุม |
-| :--- | :--- |
-| **WEB-16-01** | <ul><li>ความร้อน</li><li>อุณหภูมิ</li><li>ความจุความร้อน</li><li>ความร้อนจำเพาะ</li><li>ความร้อนแฝง</li></ul> |
-| **WEB-16-02** | <ul><li>แก๊สอุดมคติ</li><li>กฎของแก๊สอุดมคติ</li></ul> |
-| **WEB-16-03** | <ul><li>ทฤษฎีจลน์ของแก๊ส</li><li>ความดันและอัตราเร็ว RMS</li><li>พลังงานจลน์เฉลี่ยของแก๊ส</li></ul> |
-| **WEB-16-04** | <ul><li>กฎข้อที่หนึ่งของอุณหพลศาสตร์</li><li>พลังงานภายในระบบ</li><li>งานที่ทำโดยแก๊ส</li></ul> |
-
-</details>
-
-<details open>
-<summary><b>🔴 Chapter 17 : ของแข็งและของไหล (Status: 🚧 Planned)</b></summary>
-<br>
-
-| รหัสบทเรียน | หัวข้อย่อยและเนื้อหาที่ครอบคลุม |
-| :--- | :--- |
-| **WEB-17-01** | <ul><li>ของแข็งและสภาพยืดหยุ่น</li><li>ความเค้นและความเครียด</li><li>มอดุลัสของยัง</li></ul> |
-| **WEB-17-02** | <ul><li>ความตึงผิว</li><li>ความหนืด</li></ul> |
-| **WEB-17-03** | <ul><li>ของไหลสถิต</li><li>ความดัน</li><li>แรงพยุง</li></ul> |
-| **WEB-17-04** | <ul><li>พลศาสตร์ของของไหล</li><li>สมการความต่อเนื่อง</li><li>สมการแบร์นูลี</li></ul> |
-
-</details>
+| รหัสหมวดหมู่ / บทเรียน | หัวข้อบทเรียนหลัก | ไอคอน & โทนสี | สาระและหัวข้อย่อย |
+| :--- | :--- | :--- | :--- |
+| **`School Work`**<br>**บทที่ 15** | **แม่เหล็กและไฟฟ้า** | 🖼️ `picture/EM.png`<br>🔹 Neon Blue (`#00f3ff`) | <ul><li>15.1 สนามแม่เหล็ก</li><li>15.2 แรงแม่เหล็ก</li><li>15.3 โมเมนต์ของแรงคู่ควบ</li><li>15.4 กระแสไฟฟ้าเหนี่ยวนำและอีเอ็มเอฟเหนี่ยวนำ</li><li>15.5 ไฟฟ้ากระแสสลับ</li></ul> |
+| **`My Work`**<br>**บทที่ 16** | **ความร้อนและแก๊ส** | 🖼️ `picture/thermal.png`<br>🔸 Luxury Gold (`#ffd700`) | <ul><li>16.1 ความร้อน (ความจุความร้อน, ความร้อนจำเพาะ, ความร้อนแฝง)</li><li>16.2 แก๊สอุดมคติ (กฎของแก๊สอุดมคติ)</li><li>16.3 ทฤษฎีจลน์ของแก๊ส (ความดัน, อัตราเร็ว RMS, พลังงานจลน์เฉลี่ย)</li><li>16.4 กฎข้อที่ 1 อุณหพลศาสตร์ (พลังงานภายในระบบ, งานโดยแก๊ส)</li></ul> |
+| **`Dev Zone`**<br>**บทที่ 17** | **ของแข็งและของไหล** | 🖼️ `picture/solid.png`<br>🔻 Neon Red (`#ff3333`) | <ul><li>17.1 ของแข็งและสภาพยืดหยุ่น (ความเค้น, ความเครียด, มอดุลัสของยัง)</li><li>17.2 ของไหลสถิต (ความดัน, แรงพยุง, ความตึงผิว, ความหนืด)</li><li>17.3 พลศาสตร์ของของไหล (สมการความต่อเนื่อง, สมการแบร์นูลี)</li></ul> |
 
 ---
 
-## <a id="standard-template"></a>📋 Standard Learning Template (รูปแบบบทเรียนมาตรฐาน)
+### <a id="book-6"></a>📙 มัธยมศึกษาปีที่ 6 เล่ม 6 (Status: 🆕 Added from `PhysicsBook6.md` / 🚧 In Development)
 
-เพื่อความเป็นเอกภาพของเนื้อหา ทุกบทเรียนการเรียนรู้ในระบบจะประกอบไปด้วยหัวข้อมาตรฐาน 10 ส่วน ดังนี้:
+| รหัสบทเรียน | หัวข้อบทเรียนหลัก | สาระสำคัญและหัวข้อย่อยที่ครอบคลุม |
+| :--- | :--- | :--- |
+| **บทที่ 18** | **คลื่นแม่เหล็กไฟฟ้า**<br>*(Electromagnetic Waves)* | <ul><li><b>18.1 การเกิดคลื่นแม่เหล็กไฟฟ้า:</b> แนวคิดของแมกซ์เวลล์และการทดลองของเฮิรตซ์</li><li><b>18.2 สเปกตรัมของคลื่นแม่เหล็กไฟฟ้า:</b> คลื่นวิทยุ, ไมโครเวฟ, อินฟราเรด, แสง, อัลตราไวโอเลต, รังสีเอกซ์, รังสีแกมมา</li><li><b>18.3 โพลาไรเซชันของคลื่นแม่เหล็กไฟฟ้า:</b> แสงไม่โพลาไรส์, แสงโพลาไรส์เชิงเส้น, แผ่นโพลารอยด์</li><li><b>18.4 การประยุกต์ใช้คลื่นแม่เหล็กไฟฟ้า:</b> เครื่องฉายรังสีเอกซ์, CT Scan, รีโมทคอนโทรล, GPS, MRI</li><li><b>18.5 การสื่อสารโดยอาศัยคลื่นแม่เหล็กไฟฟ้า:</b> การสื่อสารด้วยคลื่นวิทยุ/ไมโครเวฟ/แสง, สัญญาณแอนะล็อกและดิจิทัล</li></ul> |
+| **บทที่ 19** | **ฟิสิกส์อะตอม**<br>*(Atomic Physics)* | <ul><li><b>19.1 สมมติฐานของพลังค์และทฤษฎีอะตอมของโบร์:</b> การแผ่รังสีของวัตถุดำ, ทฤษฎีอะตอมของโบร์, เส้นสเปกตรัมของอะตอมไฮโดรเจน</li><li><b>19.2 ปรากฏการณ์โฟโตอิเล็กทริก:</b> ควอนตัมของแสงและโฟตอน, ฟังก์ชันงาน, พลังงานจลน์สูงสุดของโฟโตอิเล็กตรอน</li><li><b>19.3 ทวิภาวะของคลื่นและอนุภาค:</b> สมมติฐานของเดอบรอยล์, ความยาวคลื่นเดอบรอยล์, กลศาสตร์ควอนตัมและการประยุกต์ใช้</li></ul> |
+| **บทที่ 20** | **ฟิสิกส์นิวเคลียร์และฟิสิกส์อนุภาค**<br>*(Nuclear and Particle Physics)* | <ul><li><b>20.1 เสถียรภาพของนิวเคลียส:</b> แรงนิวเคลียร์, พลังงานยึดเหนี่ยว (Binding Energy)</li><li><b>20.2 กัมมันตภาพรังสี:</b> รังสีแอลฟา บีตา แกมมา, สมการการสลายตัว, กัมมันตภาพ, ครึ่งชีวิต (Half-life)</li><li><b>20.3 ปฏิกิริยานิวเคลียร์และพลังงานนิวเคลียร์:</b> ปฏิกิริยาฟิชชัน (Fission), ฟิวชัน (Fusion), การคำนวณพลังงานนิวเคลียร์</li><li><b>20.4 ประโยชน์และการป้องกันอันตรายจากรังสี:</b> การประยุกต์ใช้ประโยชน์ทางการแพทย์/เกษตร/อุตสาหกรรม, รังสีในธรรมชาติ</li><li><b>20.5 ฟิสิกส์อนุภาค:</b> อนุภาคพื้นฐาน, แบบจำลองมาตรฐาน (Standard Model), ประโยชน์จากการวิจัยฟิสิกส์อนุภาค</li></ul> |
 
-1.  **Hero Section** – หน้าต้อนรับและป้ายแนะนำบทเรียน
-2.  **จุดประสงค์การเรียนรู้** – ชี้แจงเป้าหมายที่คาดหวังในบทเรียน
-3.  **เนื้อหาหลัก** – บทเรียนทฤษฎีและคำอธิบาย
-4.  **Infographic** – ภาพอินโฟกราฟิกสรุปเข้าใจง่าย
-5.  **Interactive Simulation** – เครื่องมือจำลองทางฟิสิกส์เชิงตอบโต้
-6.  **ตัวอย่างโจทย์** – โจทย์ฝึกคำนวณและวิธีคิดอย่างละเอียด
+---
+
+## <a id="admin-system"></a>🔒 ระบบผู้ดูแลระบบ (Admin Management System)
+
+ระบบมีส่วนจัดการข้อมูลแบบครบวงจรสำหรับผู้ดูแลระบบ (Admin Portal):
+
+1.  **Authentication Control (ระบบเข้าสู่ระบบ):**
+    *   เข้าสู่ระบบผ่าน Firebase Auth (`signInWithEmailAndPassword`)
+    *   รองรับการใส่เฉพาะชื่อผู้ใช้ โดยระบบจะต่อท้าย `@hongson.ac.th` ให้อัตโนมัติ
+2.  **Node Injector (เพิ่มลิงก์ใหม่):**
+    *   เพิ่มชื่อสื่อ (Web Name), URL ปลายทาง, เลือกหมวดหมู่บทเรียน, กำหนดลำดับ (Order) และตั้งค่าเปิด/ปิดการแสดงผลสาธารณะ
+3.  **Real-time Order Swapping (ย้ายลำดับขึ้น-ลง):**
+    *   ปุ่มลูกศรย้ายขึ้น/ลง (`moveLink`) เพื่อสลับลำดับการแสดงผลการ์ดใน Firestore แบบ Real-time
+4.  **Visibility Control (ซ่อน/แสดงผล):**
+    *   สวิตช์เปิด-ปิดสถานะ `visible` ของการ์ด หากถูกซ่อน ผู้เรียนทั่วไปจะไม่เห็น แต่ Admin จะเห็นป้าย **`HIDDEN`** โปร่งแสง
+5.  **Edit & Delete Nodes (แก้ไขและลบ):**
+    *   Modal สำหรับแก้ไขข้อมูลเดิม และปุ่มยืนยันลบข้อมูลออกจาก Firestore
+
+---
+
+## <a id="pwa-features"></a>📱 คุณสมบัติ PWA & Offline Support
+
+*   **PWA Standalone Display:** รองรับการติดตั้งลงใน Android, iOS และ Desktop เสมือนแอปพลิเคชันเนทีฟ
+*   **Service Worker Strategy (`sw.js`):**
+    *   ใช้กลยุทธ์ **Network First** พร้อมสลับเป็น **Cache Fallback** เมื่อไม่มีสัญญาณอินเทอร์เน็ต
+    *   พรีแคชไฟล์หลักของระบบ: `index.html`, `manifest.json`, และรูปภาพไอคอนทั้งหมดในโฟลเดอร์ `picture/`
+*   **iOS Safe Area Support:** รองรับขอบหน้าจอทรงหยดน้ำและรอยบากของ iPhone/iPad ทั้งส่วน Header และ Footer
+
+---
+
+## <a id="standard-template"></a>📋 รูปแบบบทเรียนมาตรฐาน (Standard Learning Template)
+
+แต่ละสื่อการเรียนรู้ย่อยในระบบถูกออกแบบโครงสร้างมาตรฐาน 10 ส่วน:
+
+1.  **Hero Section** – ส่วนต้อนรับและชื่อบทเรียน
+2.  **จุดประสงค์การเรียนรู้** – เป้าหมายเชิงพฤติกรรม
+3.  **เนื้อหาหลัก** – สรุปทฤษฎีและคำอธิบาย
+4.  **Infographic** – อินโฟกราฟิกสรุปประเด็นสำคัญ
+5.  **Interactive Simulation** – แบบจำลองสถานการณ์โต้ตอบได้
+6.  **ตัวอย่างโจทย์** – โจทย์และขั้นตอนการคำนวณอย่างละเอียด
 7.  **แบบฝึกหัด** – แบบฝึกหัดทบทวนระหว่างเรียน
-8.  **Quiz 10 ข้อ** – แบบทดสอบหลังเรียนเพื่อวัดระดับความรู้
-9.  **สรุปบทเรียน** – สรุปคีย์เวิร์ดและสูตรคำนวณที่สำคัญ
-10. **ปุ่มกลับหน้าหลัก** – ลิงก์สำหรับเปลี่ยนหน้ากลับไปยังศูนย์รวมบทเรียน (Portal)
+8.  **Quiz 10 ข้อ** – แบบทดสอบหลังเรียนประเมินความเข้าใจ
+9.  **สรุปบทเรียน** – สรุปสูตรและแนวคิดสำคัญ
+10. **ปุ่มกลับหน้าหลัก** – ลิงก์กลับสู่ Physics KruTing Hub (Portal)
 
 ---
 
-## <a id="project-structure"></a>📁 Project Structure (โครงสร้างโฟลเดอร์)
+## <a id="project-structure"></a>📁 โครงสร้างโปรเจกต์ (Project Structure)
 
 ```text
 physics-kruting-hub/
-├── chapter15/            # สื่อการเรียนการสอน บทที่ 15
-├── chapter16/            # สื่อการเรียนการสอน บทที่ 16
-├── chapter17/            # สื่อการเรียนการสอน บทที่ 17
-├── firebase/             # ไฟล์ตั้งค่าและเชื่อมโยงฐานข้อมูล Firebase
-├── picture/              # โฟลเดอร์เก็บสื่อ รูปภาพ และอินโฟกราฟิกของระบบ
-├── index.html            # พอร์ทัลกลางสำหรับผู้ใช้งานทุกคน (Main Entry Point)
-├── style.css             # ไฟล์สไตล์สําหรับหน้าพอร์ทัลกลาง
-├── manifest.json         # ไฟล์ระบุคุณลักษณะความเป็น PWA ของระบบ
-├── sw.js                 # Service Worker สำหรับเก็บแคชและช่วยให้อ่านออฟไลน์ได้
-├── PROJECT_WORKFLOW.md   # คู่มือและกระบวนการทำงานของโปรเจกต์
-└── README.md             # เอกสารอธิบายรายละเอียดโครงงาน (ไฟล์ปัจจุบัน)
+├── picture/                  # สื่อรูปภาพและไอคอนประจำระบบ
+│   ├── EM.png                # ไอคอนบทที่ 15 (แม่เหล็กและไฟฟ้า)
+│   ├── thermal.png           # ไอคอนบทที่ 16 (ความร้อนและแก๊ส)
+│   ├── solid.png             # ไอคอนบทที่ 17 (ของแข็งและของไหล)
+│   ├── app_logo.png          # โลโก้แอปพลิเคชันหลัก
+│   ├── icon-192.png          # PWA App Icon (192x192)
+│   ├── icon-512.png          # PWA App Icon (512x512)
+│   └── apple-touch-icon.png  # iOS Touch Icon (180x180)
+├── index.html                # หน้า Web App Portal หลัก (Cyberpunk UI + Firebase Integration)
+├── style.css                 # สไตล์ CSS เพิ่มเติมของระบบ
+├── manifest.json             # PWA Web App Manifest Specification
+├── sw.js                     # Service Worker สคริปต์สำหรับ Cache & Offline Mode
+├── markitdown_operater.py    # สคริปต์ Python สำหรับแปลงไฟล์ PDF เป็น Markdown (MarkItDown)
+├── PhysicsBook5.md           # ข้อมูลเนื้อหาหนังสือฟิสิกส์ ม.6 เล่ม 5 (บทที่ 15 - 17)
+├── PhysicsBook6.md           # ข้อมูลเนื้อหาหนังสือฟิสิกส์ ม.6 เล่ม 6 (บทที่ 18 - 20) 🆕
+├── PROJECT_WORKFLOW.md       # เอกสารแนวทางการทำงานและพัฒนาโปรเจกต์
+└── README.md                 # เอกสารอธิบายรายละเอียดโปรเจกต์ (ไฟล์นี้)
 ```
 
 ---
 
-## <a id="installation"></a>⚙️ Installation (วิธีติดตั้งและใช้งานในเครื่องคอมพิวเตอร์)
+## <a id="installation"></a>⚙️ การติดตั้งและเปิดใช้งาน (Installation & Setup)
 
-หากต้องการเปิดใช้งานเว็บไซต์เพื่อตรวจสอบหรือทำการพัฒนาต่อยอดในเครื่องของท่าน:
-
-1.  **คัดลอกโครงการไปยังคอมพิวเตอร์ของคุณ (Clone Project)**
+1.  **คัดลอกคลังโค้ด (Clone Repository):**
     ```bash
-    git clone https://github.com/nopphorn31/physics-kruting-hub.git
+    git clone https://github.com/Nopphorn-Somboonchai/physics-kruting-hub.git
     ```
 
-2.  **เปลี่ยนทิศทางไปยังโฟลเดอร์โครงการ (Enter Project Directory)**
+2.  **เข้าสู่โฟลเดอร์โปรเจกต์:**
     ```bash
     cd physics-kruting-hub
     ```
 
-3.  **รันระบบจำลองเซิร์ฟเวอร์ (Run Local Server)**
-    แนะนำให้รันเซิร์ฟเวอร์ด้วย `serve` เพื่อทดสอบ PWA หรือเข้าถึงพอร์ทัลได้อย่างรวดเร็ว:
-    ```bash
-    npx serve
-    ```
-    *หรือคลิกขวาที่ไฟล์ `index.html` แล้วเลือกเปิดผ่านปลั๊กอิน **Live Server** ใน VS Code เพื่อแก้ไขแบบสดได้ทันที*
+3.  **รันโปรแกรมบน Local Server:**
+    *   **วิธีที่ 1 (VS Code Live Server):** คลิกขวาที่ `index.html` ➔ เลือก **Open with Live Server**
+    *   **วิธีที่ 2 (Node.js npx serve):**
+        ```bash
+        npx serve
+        ```
+    *   เปิดบราวเซอร์ไปที่ `http://localhost:3000` หรือ URL ที่ปรากฏ
 
 ---
 
-## <a id="roadmap"></a>🗺️ Project Roadmap (แผนการดำเนินงาน)
+## <a id="roadmap"></a>🗺️ แผนการพัฒนาโปรเจกต์ (Project Roadmap)
 
-ความคืบหน้าแผนการพัฒนาตามเฟสที่กำหนด:
-
-- [ ] **Phase 1: พัฒนาสื่อบทที่ 16 (ความร้อนและแก๊ส)**
-  - [ ] WEB-16-01 (ความร้อนจำเพาะ/แฝง)
-  - [ ] WEB-16-02 (กฎของแก๊ส)
-  - [ ] WEB-16-03 (ทฤษฎีจลน์ของแก๊ส)
-  - [ ] WEB-16-04 (กฎข้อที่หนึ่งของอุณหพลศาสตร์)
-- [ ] **Phase 2: พัฒนาสื่อบทที่ 17 (ของแข็งและของไหล)**
-  - [ ] WEB-17-01 (สภาพยืดหยุ่นและมอดุลัส)
-  - [ ] WEB-17-02 (ความตึงผิวและความหนืด)
-  - [ ] WEB-17-03 (แรงพยุง)
-  - [ ] WEB-17-04 (สมการความต่อเนื่อง/แบร์นูลี)
-- [ ] **Phase 3: ปรับปรุงโครงสร้างเว็บ Portal หลัก (Main Portal Upgrade)**
-- [ ] **Phase 4: เชื่อมต่อระบบสถิติและการบันทึกข้อมูลด้วย Firebase**
-- [ ] **Phase 5: ทดสอบความสามารถและตั้งค่าแอป PWA**
-- [ ] **Phase 6: เผยแพร่ผลงานขึ้นระบบ Vercel เพื่อใช้สอนจริง**
-
----
-
-## <a id="final-goal"></a>🎯 Final Goal (เป้าหมายสูงสุด)
-
-สร้างสรรค์เครื่องมือและระบบสำหรับจัดการเรียนการสอนฟิสิกส์ ม.6 เล่ม 5 อย่างครบถ้วนและทันสมัยที่สุด:
-*   มีเว็บแอปโต้ตอบบทเรียนย่อยทั้งหมด **10 เว็บแอป (Learning Apps)**
-*   มีหน้า **Single Learning Portal** ที่สวยงามและปลอดภัยสำหรับนักเรียนทุกคน
-*   เชื่อมต่อข้อมูลและสถิติคะแนนกับ **Firebase**
-*   มีระบบการวิเคราะห์ความก้าวหน้า (**Analytics**) และเหรียญรางวัล (**Achievements**)
-*   พร้อมใช้งานได้บนสมาร์ทโฟนแบบ **PWA**
-*   เสถียรและเข้าถึงง่ายทุกที่ทุกเวลาบนคลาวด์ **Vercel**
+- [x] **Phase 1: พัฒนาและออกแบบหน้า Portal หลัก (`index.html`)**
+  - [x] พัฒนา UI สไตล์ Cyberpunk & Luxury Visual Theme
+  - [x] เชื่อมต่อ ฐานข้อมูล Firebase Firestore (Real-time `onSnapshot`)
+  - [x] สร้างระบบ Admin Authenticated & Live Link Management (CRUD / Order Swap / Visibility Toggle)
+- [x] **Phase 2: ตั้งค่า PWA & Offline Support**
+  - [x] จัดทำ `manifest.json` และไอคอนทุกขนาด
+  - [x] ลงทะเบียน Service Worker (`sw.js`) รองรับ Offline Caching
+- [x] **Phase 3: พัฒนาสื่อบทเรียนโต้ตอบ ม.6 เล่ม 5 (บทที่ 15 - 17) ✅ Completed**
+  - [x] บทที่ 15: แม่เหล็กและไฟฟ้า
+  - [x] บทที่ 16: ความร้อนและแก๊ส
+  - [x] บทที่ 17: ของแข็งและของไหล
+- [ ] **Phase 4: พัฒนาสื่อบทเรียนโต้ตอบ ม.6 เล่ม 6 (บทที่ 18 - 20) 🆕 Added**
+  - [ ] บทที่ 18: คลื่นแม่เหล็กไฟฟ้า
+  - [ ] บทที่ 19: ฟิสิกส์อะตอม
+  - [ ] บทที่ 20: ฟิสิกส์นิวเคลียร์และฟิสิกส์อนุภาค
+- [ ] **Phase 5: เผยแพร่ระบบสมบูรณ์ขึ้น Hosting (Vercel)**
 
 ---
 
-## <a id="author"></a>✍️ Author (ผู้พัฒนา)
+## <a id="final-goal"></a>🎯 เป้าหมายหลัก (Final Goal)
 
-*   **ครูนพพร สมบูรณ์ชัย (Nopphorn Somboonchai)**
-*   *โครงการสร้างสรรค์สื่อดิจิทัลการศึกษาฟิสิกส์ ม.6 เล่ม 5*
+ยกระดับการเรียนการสอนวิชาฟิสิกส์ ระดับชั้น ม.6 (เล่ม 5 และ เล่ม 6) สู่รูปแบบ **Interactive Digital Learning Hub**:
+*   ศูนย์รวมเว็บแอปการเรียนรู้ครอบคลุมทั้ง 6 บทเรียนหลัก (บทที่ 15 ถึง บทที่ 20)
+*   ระบบจัดการข้อมูลที่ยืดหยุ่น ปลอดภัย และอัปเดตข้อมูลได้แบบ Real-time ผ่าน Firebase
+*   รองรับการใช้งานบนอุปกรณ์ทุกประเภททั้งสมาร์ทโฟน แท็บเล็ต และคอมพิวเตอร์แบบ PWA
+
+---
+
+## <a id="author"></a>✍️ ผู้พัฒนา (Author Info)
+
+*   **ครูนพพร สมบูรณ์ชัย (Mr. Nopphorn Somboonchai)**
+*   *โครงการพัฒนาสื่อดิจิทัลและแอปพลิเคชันเพื่อการเรียนรู้ ฟิสิกส์ ม.6 (เล่ม 5 และ เล่ม 6)*
+*   **GitHub Repository:** [Nopphorn-Somboonchai/physics-kruting-hub](https://github.com/Nopphorn-Somboonchai/physics-kruting-hub)
