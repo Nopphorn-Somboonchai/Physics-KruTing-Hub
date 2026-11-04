@@ -29,6 +29,9 @@
             --neon-pink: #ff00ff;
             --luxury-gold: #ffd700;
             --neon-red: #ff3333;
+            --neon-violet: #b026ff;
+            --quantum-green: #00ff9d;
+            --nuclear-orange: #ff9900;
             --bg-dark: #050505;
         }
 
@@ -136,6 +139,45 @@
 
         .text-dev {
             color: var(--neon-red);
+        }
+
+        .border-wave {
+            border-color: var(--neon-violet);
+        }
+
+        .border-atom {
+            border-color: var(--quantum-green);
+        }
+
+        .border-nuclear {
+            border-color: var(--nuclear-orange);
+        }
+
+        .hover-wave:hover {
+            border-color: var(--neon-violet);
+            box-shadow: 0 0 20px rgba(176, 38, 255, 0.25);
+        }
+
+        .hover-atom:hover {
+            border-color: var(--quantum-green);
+            box-shadow: 0 0 20px rgba(0, 255, 157, 0.25);
+        }
+
+        .hover-nuclear:hover {
+            border-color: var(--nuclear-orange);
+            box-shadow: 0 0 20px rgba(255, 153, 0, 0.25);
+        }
+
+        .text-wave {
+            color: var(--neon-violet);
+        }
+
+        .text-atom {
+            color: var(--quantum-green);
+        }
+
+        .text-nuclear {
+            color: var(--nuclear-orange);
         }
 
         /* Link Card Styles */
@@ -328,6 +370,9 @@
                                 <option value="School Work">บทที่ 15 แม่เหล็กและไฟฟ้า</option>
                                 <option value="My Work">บทที่ 16 ความร้อนและแก๊ส</option>
                                 <option value="Dev Zone">บทที่ 17 ของแข็งและของไหล</option>
+                                <option value="Chapter 18">บทที่ 18 คลื่นแม่เหล็กไฟฟ้า</option>
+                                <option value="Chapter 19">บทที่ 19 ฟิสิกส์อะตอม</option>
+                                <option value="Chapter 20">บทที่ 20 ฟิสิกส์นิวเคลียร์และฟิสิกส์อนุภาค</option>
                             </select>
                             <div
                                 class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-gray-500">
@@ -398,6 +443,15 @@
         let currentLinks = [];
         let isAdminLoggedIn = false;
 
+        const CATEGORIES = [
+            { id: 'School Work', title: 'บทที่ 15 แม่เหล็กและไฟฟ้า', icon: 'picture/EM.png', fallbackIcon: 'fa-bolt', colorClass: 'text-school', borderClass: 'border-school', hoverClass: 'hover-school', aliases: ['บทที่ 15', 'School Work', 'แม่เหล็กและไฟฟ้า'] },
+            { id: 'My Work', title: 'บทที่ 16 ความร้อนและแก๊ส', icon: 'picture/thermal.png', fallbackIcon: 'fa-fire', colorClass: 'text-work', borderClass: 'border-work', hoverClass: 'hover-work', aliases: ['บทที่ 16', 'My Work', 'ความร้อนและแก๊ส'] },
+            { id: 'Dev Zone', title: 'บทที่ 17 ของแข็งและของไหล', icon: 'picture/solid.png', fallbackIcon: 'fa-cube', colorClass: 'text-dev', borderClass: 'border-dev', hoverClass: 'hover-dev', aliases: ['บทที่ 17', 'Dev Zone', 'ของแข็งและของไหล'] },
+            { id: 'Chapter 18', title: 'บทที่ 18 คลื่นแม่เหล็กไฟฟ้า', icon: 'picture/wave.png', fallbackIcon: 'fa-wave-square', colorClass: 'text-wave', borderClass: 'border-wave', hoverClass: 'hover-wave', aliases: ['บทที่ 18', 'Chapter 18', 'คลื่นแม่เหล็กไฟฟ้า', 'Electromagnetic Waves'] },
+            { id: 'Chapter 19', title: 'บทที่ 19 ฟิสิกส์อะตอม', icon: 'picture/atom.png', fallbackIcon: 'fa-atom', colorClass: 'text-atom', borderClass: 'border-atom', hoverClass: 'hover-atom', aliases: ['บทที่ 19', 'Chapter 19', 'ฟิสิกส์อะตอม', 'Atomic Physics'] },
+            { id: 'Chapter 20', title: 'บทที่ 20 ฟิสิกส์นิวเคลียร์และฟิสิกส์อนุภาค', icon: 'picture/nuclear.png', fallbackIcon: 'fa-radiation', colorClass: 'text-nuclear', borderClass: 'border-nuclear', hoverClass: 'hover-nuclear', aliases: ['บทที่ 20', 'Chapter 20', 'ฟิสิกส์นิวเคลียร์และฟิสิกส์อนุภาค', 'Nuclear and Particle Physics'] }
+        ];
+
         // เช็คสถานะการเข้าสู่ระบบ
         onAuthStateChanged(auth, (user) => {
             if (user) {
@@ -413,7 +467,7 @@
                 document.getElementById('add-btn').classList.add('hidden');
                 document.getElementById('add-btn-mobile').classList.add('hidden');
             }
-            if (currentLinks.length > 0) {
+            if (currentLinks.length > 0 || isAdminLoggedIn) {
                 renderCategorizedLinks(currentLinks);
             }
         });
@@ -485,27 +539,24 @@
             const contentArea = document.getElementById('content-area');
             contentArea.innerHTML = '';
 
-            const categories = [
-                { id: 'School Work', title: 'บทที่ 15 แม่เหล็กและไฟฟ้า', icon: 'picture/EM.png', colorClass: 'text-school', borderClass: 'border-school', hoverClass: 'hover-school' },
-                { id: 'My Work', title: 'บทที่ 16 ความร้อนและแก๊ส', icon: 'picture/thermal.png', colorClass: 'text-work', borderClass: 'border-work', hoverClass: 'hover-work' },
-                { id: 'Dev Zone', title: 'บทที่ 17 ของแข็งและของไหล', icon: 'picture/solid.png', colorClass: 'text-dev', borderClass: 'border-dev', hoverClass: 'hover-dev' }
-            ];
-
-            categories.forEach(cat => {
-                let catLinks = links.filter(link => (link.category || 'My Work') === cat.id);
+            CATEGORIES.forEach(cat => {
+                let catLinks = links.filter(link => {
+                    const linkCat = link.category || 'My Work';
+                    return linkCat === cat.id || linkCat === cat.title || (cat.aliases && cat.aliases.includes(linkCat));
+                });
 
                 if (!isAdminLoggedIn) {
                     catLinks = catLinks.filter(link => link.visible !== false);
                 }
 
+                const isImageIcon = cat.icon.includes('.') || cat.icon.includes('/');
+                const iconHtml = isImageIcon
+                    ? `<img src="${cat.icon}" alt="${cat.title}" class="w-7 h-7 object-contain" onerror="this.onerror=null; this.outerHTML='<i class=\'fa-solid ${cat.fallbackIcon || 'fa-atom'} text-2xl ${cat.colorClass}\'></i>'" />`
+                    : `<i class="fa-solid ${cat.icon} text-2xl ${cat.colorClass}"></i>`;
+
                 if (catLinks.length > 0) {
                     const section = document.createElement('div');
                     section.className = "mb-10";
-
-                    const isImageIcon = cat.icon.includes('.') || cat.icon.includes('/');
-                    const iconHtml = isImageIcon
-                        ? `<img src="${cat.icon}" alt="${cat.title}" class="w-7 h-7 object-contain" />`
-                        : `<i class="fa-solid ${cat.icon} text-2xl ${cat.colorClass}"></i>`;
 
                     section.innerHTML = `
                         <div class="flex items-center gap-3 mb-6 border-b border-gray-800 pb-2">
@@ -595,6 +646,25 @@
                         `;
                         gridContainer.appendChild(card);
                     });
+                } else if (isAdminLoggedIn) {
+                    const section = document.createElement('div');
+                    section.className = "mb-8 p-4 md:p-5 rounded-xl border border-dashed border-gray-800 bg-[#0a0a0a]/50 hover:border-gray-700 transition-all";
+                    section.innerHTML = `
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div class="flex items-center gap-3 opacity-75">
+                                ${iconHtml}
+                                <div>
+                                    <h3 class="font-cyber text-base md:text-lg font-bold text-gray-300 tracking-wider">${cat.title}</h3>
+                                    <p class="text-[11px] text-gray-500 font-mono">0 NODES IN THIS CATEGORY</p>
+                                </div>
+                            </div>
+                            <button onclick="openAddModalForCategory('${cat.id}')"
+                                class="cyber-btn px-4 py-2 rounded text-xs font-bold border border-current ${cat.colorClass} hover:bg-white/5 flex items-center justify-center gap-2 self-start sm:self-auto cursor-pointer">
+                                <i class="fa-solid fa-plus"></i> เพิ่มเนื้อหาในบทนี้
+                            </button>
+                        </div>
+                    `;
+                    contentArea.appendChild(section);
                 }
             });
         }
@@ -654,7 +724,11 @@
             const orderInput = document.getElementById('web-order').value;
             let parsedOrder = orderInput === '' ? null : parseInt(orderInput, 10);
             if (parsedOrder === null) {
-                const catLinks = currentLinks.filter(l => (l.category || 'My Work') === category);
+                const catObj = CATEGORIES.find(c => c.id === category || c.title === category || (c.aliases && c.aliases.includes(category)));
+                const catLinks = currentLinks.filter(l => {
+                    const lCat = l.category || 'My Work';
+                    return lCat === category || (catObj && catObj.aliases && catObj.aliases.includes(lCat));
+                });
                 parsedOrder = catLinks.length;
             }
 
@@ -696,7 +770,9 @@
             if (!link) return;
 
             document.getElementById('web-id').value = link.id;
-            document.getElementById('web-category').value = link.category || 'My Work';
+            const linkCat = link.category || 'My Work';
+            const matchedCat = CATEGORIES.find(c => c.id === linkCat || c.title === linkCat || (c.aliases && c.aliases.includes(linkCat)));
+            document.getElementById('web-category').value = matchedCat ? matchedCat.id : linkCat;
             document.getElementById('web-name').value = link.name;
             document.getElementById('web-url').value = link.url;
             document.getElementById('web-order').value = link.order !== undefined ? link.order : '';
@@ -751,13 +827,30 @@
             if (event.target.id === 'login-modal') closeModal('login-modal');
         }
 
+        // ฟังก์ชันเปิด Modal เพิ่มข้อมูลโดยระบุหมวดหมู่ล่วงหน้า
+        function openAddModalForCategory(catId) {
+            openAddModal();
+            if (catId) {
+                const select = document.getElementById('web-category');
+                if (select) {
+                    select.value = catId;
+                }
+            }
+        }
+
         // ฟังก์ชันเลื่อนตำแหน่งหัวข้อขึ้น/ลง
         async function moveLink(id, direction) {
             const link = currentLinks.find(l => l.id === id);
             if (!link) return;
 
-            const category = link.category || 'My Work';
-            const catLinks = currentLinks.filter(l => (l.category || 'My Work') === category);
+            const linkCat = link.category || 'My Work';
+            const matchedCat = CATEGORIES.find(c => c.id === linkCat || c.title === linkCat || (c.aliases && c.aliases.includes(linkCat)));
+            const catId = matchedCat ? matchedCat.id : linkCat;
+
+            const catLinks = currentLinks.filter(l => {
+                const lCat = l.category || 'My Work';
+                return lCat === catId || (matchedCat && matchedCat.aliases && matchedCat.aliases.includes(lCat));
+            });
 
             const index = catLinks.findIndex(l => l.id === id);
             if (index === -1) return;
@@ -805,6 +898,7 @@
         window.submitLink = submitLink;
         window.toggleMobileMenu = toggleMobileMenu;
         window.openAddModal = openAddModal;
+        window.openAddModalForCategory = openAddModalForCategory;
         window.closeModal = closeModal;
         window.handleAdminAuthClick = handleAdminAuthClick;
         window.loginAdmin = loginAdmin;

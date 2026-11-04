@@ -1,10 +1,13 @@
-const CACHE_NAME = 'physics-hub-v1';
+const CACHE_NAME = 'physics-hub-v2';
 const ASSETS = [
   './',
   './index.html',
   './picture/EM.png',
   './picture/solid.png',
   './picture/thermal.png',
+  './picture/wave.png',
+  './picture/atom.png',
+  './picture/nuclear.png',
   './picture/app_logo.png',
   './picture/icon-192.png',
   './picture/icon-512.png',
