@@ -1,4 +1,4 @@
-const CACHE_NAME = 'physics-hub-v2';
+const CACHE_NAME = 'physics-hub-v3';
 const ASSETS = [
   './',
   './index.html',
