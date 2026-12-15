@@ -1,0 +1,7 @@
+# Environment variables / API keys
+.env
+.env.*
+
+# OCR checkpoint cache & Python cache
+.*_ocr_cache/
+__pycache__/
